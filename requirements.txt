@@ -1,0 +1,10 @@
+# For Streamlit version
+streamlit
+pandas
+numpy
+scikit-learn
+joblib
+
+# For Flask version (comment out if using Streamlit)
+# Flask==3.0.0
+# Werkzeug==3.0.1

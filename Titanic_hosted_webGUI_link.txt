@@ -1,0 +1,60 @@
+============================================================
+WINE CULTIVAR ORIGIN PREDICTION SYSTEM
+Submission Information
+============================================================
+
+Name: Joy Omoyeni
+
+Matric Number: 23CG034134
+
+Machine Learning Algorithm Used: Random Forest Classifier
+
+Model Persistence Method: Joblib
+
+Selected Features (6):
+  1. alcohol
+  2. malic_acid
+  3. flavanoids
+  4. color_intensity
+  5. hue
+  6. proline
+
+Live URL of Hosted Application: https://omoyeni-queryapp.onrender.com
+
+
+GitHub Repository Link: https://github.com/Joyomoyeni/Titanic_Survival_Prediction-
+
+============================================================
+DEPLOYMENT NOTES
+============================================================
+
+Deployment Platform Used: [Render.com / PythonAnywhere / Other]
+
+Date of Deployment: [Enter deployment date]
+
+Any Special Notes: [Optional - Add any notes about your deployment]
+
+============================================================
+MODEL PERFORMANCE METRICS
+============================================================
+
+Accuracy: [Will be auto-generated when you run the notebook]
+Precision (Weighted): [Will be auto-generated when you run the notebook]
+Recall (Weighted): [Will be auto-generated when you run the notebook]
+F1-Score (Weighted): [Will be auto-generated when you run the notebook]
+
+============================================================
+SUBMISSION CHECKLIST
+============================================================
+
+[ ] Model trained and saved successfully
+[ ] Flask application tested locally
+[ ] Application deployed and accessible via live URL
+[ ] All files uploaded to GitHub
+[ ] requirements.txt includes all dependencies
+[ ] This file filled out completely
+[ ] Submitted to Scorac.com before deadline (Jan 21, 2026 11:59 PM)
+
+============================================================
+END OF SUBMISSION INFORMATION
+============================================================
